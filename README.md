@@ -30,3 +30,9 @@ mysql -u root -p < converted.sql
 ```
 
 Last real change November 2014 (cluster config removed).
+
+## AI-assisted documentation
+
+The maintainer used AI tools to help update this README. This disclosure
+covers recent documentation work and makes no claim about how the original
+project was written.
